@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, sans-serif;
+  background-color: #f2f2f7;
+  color: #1c1c1e;
+  padding-bottom: 80px; /* Platz für das untere Menü */
+}
+
+header {
+  background-color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+header h1 {
+  font-size: 20px;
+}
+
+/* Alle Bildschirme sind erstmal versteckt ... */
+.screen {
+  display: none;
+  padding: 20px;
+}
+
+/* ... außer dem, der gerade "aktiv" ist */
+.screen.active {
+  display: block;
+}
+
+.overstunden-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.overstunden-box .label {
+  font-size: 14px;
+  color: #8e8e93;
+  margin-bottom: 8px;
+}
+
+.grosse-zahl {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 12px;
+  background-color: #007aff;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+button:active {
+  opacity: 0.7;
+}
+
+#bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  background-color: #ffffff;
+  border-top: 1px solid #e0e0e0;
+  padding: 10px 0;
+}
+
+#bottom-nav button {
+  flex: 1;
+  margin: 0 8px;
+  background-color: transparent;
+  color: #007aff;
+  font-weight: 500;
+  padding: 8px;
+}
+.kalender-eintrag {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kalender-info span {
+  color: #636366;
+  font-size: 14px;
+}
+
+.btn-loeschen {
+  width: auto;
+  background-color: #ff3b30;
+  padding: 8px 14px;
+  font-size: 13px;
+  margin-bottom: 0;
+}
+.btn-sekundaer {
+  background-color: transparent;
+  color: #007aff;
+  border: 1px solid #007aff;
+}

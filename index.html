@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arbeitszeit</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head>
+<body>
+
+  <!-- Kopfzeile mit Titel -->
+  <header>
+    <h1>Arbeitszeit</h1>
+  </header>
+
+  <!-- Startbildschirm: Überstunden-Anzeige -->
+  <main id="screen-start" class="screen active">
+    <div class="overstunden-box">
+      <p class="label">Gesamt-Überstunden</p>
+      <p id="gesamt-ueberstunden" class="grosse-zahl">0 Std 0 Min</p>
+    </div>
+    <button id="btn-neuer-tag">+ Neuer Tag</button>
+    <button id="btn-kalender">Kalender</button>
+    <button id="btn-einstellungen">Einstellungen</button>
+  </main>
+  <!-- Bildschirm: Neuer Tag eintragen -->
+  <main id="screen-neuer-tag" class="screen">
+    <h2>Neuer Tag</h2>
+    <button id="btn-zurueck" class="btn-sekundaer">← Zurück</button>
+    
+    <label>Datum</label>
+    <input type="date" id="input-datum">
+
+    <label>Arbeitsort</label>
+    <select id="input-ort">
+      <option value="buero">Büro</option>
+      <option value="homeoffice">Homeoffice</option>
+    </select>
+
+    <label>Startzeit</label>
+    <input type="time" id="input-start">
+
+    <label>Endzeit</label>
+    <input type="time" id="input-ende">
+
+    <label>Pause (Minuten)</label>
+    <input type="number" id="input-pause" value="30">
+    <button id="btn-timer-start" class="btn-sekundaer">Pause-Timer starten</button>
+    <p id="timer-anzeige"></p>
+
+    <label>Zusätzliche Pausen (Minuten, z.B. Rauchen)</label>
+    <input type="number" id="input-extra-pause" value="0">
+
+    <button id="btn-berufsschule">Berufsschultag (7:36 automatisch)</button>
+    <button id="btn-tag-speichern">Speichern</button>
+
+    <div id="tag-ergebnis"></div>
+  </main>
+
+  <!-- Bildschirm: Kalender -->
+  <main id="screen-kalender" class="screen">
+    <h2>Kalender</h2>
+    <div id="kalender-liste"></div>
+  </main>
+
+  <!-- Bildschirm: Einstellungen -->
+  <main id="screen-einstellungen" class="screen">
+    <h2>Einstellungen</h2>
+    <label>Soll-Arbeitszeit (Stunden)</label>
+    <input type="number" id="input-soll-stunden" value="7">
+    <label>Soll-Arbeitszeit (Minuten)</label>
+    <input type="number" id="input-soll-minuten" value="36">
+    <button id="btn-einstellungen-speichern">Speichern</button>
+  </main>
+
+  <!-- Unteres Navigationsmenü -->
+  <nav id="bottom-nav">
+    <button data-target="screen-start">Start</button>
+    <button data-target="screen-kalender">Kalender</button>
+    <button data-target="screen-einstellungen">Einstellungen</button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
